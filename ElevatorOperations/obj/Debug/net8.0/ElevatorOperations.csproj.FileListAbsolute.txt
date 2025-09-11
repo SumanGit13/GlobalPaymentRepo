@@ -1,0 +1,14 @@
+D:\Projects\GlobalPayments\ElevatorOperations\bin\Debug\net8.0\ElevatorOperations.exe
+D:\Projects\GlobalPayments\ElevatorOperations\bin\Debug\net8.0\ElevatorOperations.deps.json
+D:\Projects\GlobalPayments\ElevatorOperations\bin\Debug\net8.0\ElevatorOperations.runtimeconfig.json
+D:\Projects\GlobalPayments\ElevatorOperations\bin\Debug\net8.0\ElevatorOperations.dll
+D:\Projects\GlobalPayments\ElevatorOperations\bin\Debug\net8.0\ElevatorOperations.pdb
+D:\Projects\GlobalPayments\ElevatorOperations\obj\Debug\net8.0\ElevatorOperations.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\GlobalPayments\ElevatorOperations\obj\Debug\net8.0\ElevatorOperations.AssemblyInfoInputs.cache
+D:\Projects\GlobalPayments\ElevatorOperations\obj\Debug\net8.0\ElevatorOperations.AssemblyInfo.cs
+D:\Projects\GlobalPayments\ElevatorOperations\obj\Debug\net8.0\ElevatorOperations.csproj.CoreCompileInputs.cache
+D:\Projects\GlobalPayments\ElevatorOperations\obj\Debug\net8.0\ElevatorOperations.dll
+D:\Projects\GlobalPayments\ElevatorOperations\obj\Debug\net8.0\refint\ElevatorOperations.dll
+D:\Projects\GlobalPayments\ElevatorOperations\obj\Debug\net8.0\ElevatorOperations.pdb
+D:\Projects\GlobalPayments\ElevatorOperations\obj\Debug\net8.0\ElevatorOperations.genruntimeconfig.cache
+D:\Projects\GlobalPayments\ElevatorOperations\obj\Debug\net8.0\ref\ElevatorOperations.dll
